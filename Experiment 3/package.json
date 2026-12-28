@@ -1,0 +1,13 @@
+{
+  "name": "exp03-http",
+  "version": "1.0.0",
+  "description": "Experiment 3: Creating a Basic HTTP Server Using Node.js",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Student",
+  "license": "ISC"
+}
