@@ -1,0 +1,13 @@
+{
+  "name": "exp02-fs",
+  "version": "1.0.0",
+  "description": "Experiment 2: File CRUD Operations Using the Node.js fs Module",
+  "main": "file-crud.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node file-crud.js"
+  },
+  "keywords": [],
+  "author": "Student",
+  "license": "ISC"
+}
